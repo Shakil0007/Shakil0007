@@ -49,24 +49,6 @@ I am an **Odoo ERP Consultant** based in Dhaka. I align system capabilities with
 <img src="workflow.svg" alt="Requirements, Sales, Inventory, Point of Sale, Accounting, HR and Payroll" width="100%">
 </div>
 
-```mermaid
-flowchart LR
-    R([Requirements]) --> S[Sales] --> I[Inventory] --> P[Point of Sale] --> A[Accounting] --> H[HR & Payroll]
-    subgraph B[Build layer that extends the core]
-        direction LR
-        M[Custom Modules]
-        ST[Odoo Studio]
-        Q[QWeb Reports]
-    end
-    M -.-> S
-    ST -.-> I
-    Q -.-> A
-    classDef core fill:#14110b,stroke:#c9a24f,color:#f1e7d0,stroke-width:1.5px;
-    classDef build fill:#c9a24f,stroke:#14110b,color:#0d0b08,stroke-width:1px;
-    class R,S,I,P,A,H core;
-    class M,ST,Q build;
-```
-
 <img src="divider.svg" width="100%" alt="">
 
 ## 🧰 Toolbox
