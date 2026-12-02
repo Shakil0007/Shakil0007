@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-label="Let's build something together, email ariyanshakil0007@gmail.com">
+<defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#f3dfae"/><stop offset="1" stop-color="#c9a24f"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="c"><rect x="0" y="0" width="900" height="130" rx="20"/></clipPath></defs>
+<style>.h{font:700 28px Georgia,'Times New Roman',serif;fill:#0d0b08}.p{font:500 14px 'SFMono-Regular',Consolas,Menlo,monospace;fill:#3a2d10;letter-spacing:1px}.k{font:700 13px 'SFMono-Regular',Consolas,Menlo,monospace;fill:#e6c98f;letter-spacing:2px}</style>
+<g clip-path="url(#c)"><rect width="900" height="130" fill="url(#b)"/>
+<rect x="-160" width="120" height="130" fill="url(#s)" transform="skewX(-20)"><animate attributeName="x" values="-200;1000" dur="3.6s" repeatCount="indefinite"/></rect></g>
+<text x="40" y="58" class="h">Let's build something together.</text>
+<text x="40" y="90" class="p">ariyanshakil0007@gmail.com   ·   Odoo consulting, custom modules, automation</text>
+<g transform="translate(700 38)"><rect width="160" height="54" rx="27" fill="#0d0b08"><animate attributeName="opacity" values="1;.88;1" dur="2s" repeatCount="indefinite"/></rect><text x="80" y="33" text-anchor="middle" class="k">SAY HELLO →</text></g>
+</svg>
