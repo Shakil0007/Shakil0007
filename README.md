@@ -2,8 +2,6 @@
 
 <a href="https://shakil-sarder-odoo.pages.dev/"><img src="header.svg" alt="Md. Shakil Sarder, Odoo ERP Consultant" width="100%"></a>
 
-<img src="status.svg" alt="Currently Executive, Odoo Implementation at Cityscape International Ltd." width="100%">
-
 <br>
 
 <a href="https://shakil-sarder-odoo.pages.dev/"><img src="https://img.shields.io/badge/Live%20Portfolio-Open-c9a24f?style=for-the-badge&logo=googlechrome&logoColor=0d0b08&labelColor=0d0b08" alt="Live portfolio"></a>
