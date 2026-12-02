@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Odoo workflow: requirements to payroll">
+<defs><filter id="gl" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>
+.nd{fill:#14110b;stroke:#e6c98f;stroke-opacity:.35}
+.lit{fill:#e6c98f;fill-opacity:.16;stroke:#e6c98f;stroke-width:1.4}
+.nt{font:600 13px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#f1e7d0}
+.fl{fill:none;stroke:#e6c98f;stroke-opacity:.5;stroke-dasharray:4 5;animation:d 1s linear infinite}@keyframes d{to{stroke-dashoffset:-18}}
+.tt{font:400 12px 'SFMono-Regular',Consolas,monospace;fill:#9a8f7a;letter-spacing:3px}
+</style>
+<rect width="900" height="200" rx="16" fill="#0d0b08" stroke="#e6c98f" stroke-opacity=".2"/>
+<text x="30" y="40" class="tt">HOW A PROJECT FLOWS THROUGH ODOO</text>
+<path d="M148.0,104.0 H174.4" class="fl"/><path d="M292.4,104.0 H318.8" class="fl"/><path d="M436.8,104.0 H463.20000000000005" class="fl"/><path d="M581.2,104.0 H607.6" class="fl"/><path d="M725.6,104.0 H752.0" class="fl"/><g><rect x="30.0" y="78" width="118" height="52" rx="12" class="nd"/>
+<rect x="30.0" y="78" width="118" height="52" rx="12" class="lit" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.3;1" dur="7.2s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="89.0" y="109" text-anchor="middle" class="nt">Requirements</text></g><g><rect x="174.4" y="78" width="118" height="52" rx="12" class="nd"/>
+<rect x="174.4" y="78" width="118" height="52" rx="12" class="lit" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.3;1" dur="7.2s" begin="1.0s" repeatCount="indefinite"/></rect>
+<text x="233.4" y="109" text-anchor="middle" class="nt">Sales</text></g><g><rect x="318.8" y="78" width="118" height="52" rx="12" class="nd"/>
+<rect x="318.8" y="78" width="118" height="52" rx="12" class="lit" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.3;1" dur="7.2s" begin="2.0s" repeatCount="indefinite"/></rect>
+<text x="377.8" y="109" text-anchor="middle" class="nt">Inventory</text></g><g><rect x="463.20000000000005" y="78" width="118" height="52" rx="12" class="nd"/>
+<rect x="463.20000000000005" y="78" width="118" height="52" rx="12" class="lit" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.3;1" dur="7.2s" begin="3.0s" repeatCount="indefinite"/></rect>
+<text x="522.2" y="109" text-anchor="middle" class="nt">Point of Sale</text></g><g><rect x="607.6" y="78" width="118" height="52" rx="12" class="nd"/>
+<rect x="607.6" y="78" width="118" height="52" rx="12" class="lit" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.3;1" dur="7.2s" begin="4.0s" repeatCount="indefinite"/></rect>
+<text x="666.6" y="109" text-anchor="middle" class="nt">Accounting</text></g><g><rect x="752.0" y="78" width="118" height="52" rx="12" class="nd"/>
+<rect x="752.0" y="78" width="118" height="52" rx="12" class="lit" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.22;0.3;1" dur="7.2s" begin="5.0s" repeatCount="indefinite"/></rect>
+<text x="811.0" y="109" text-anchor="middle" class="nt">HR &amp; Payroll</text></g><circle r="4" fill="#e6c98f" filter="url(#gl)"><animateMotion dur="7.2s" begin="0.0s;7.2s" repeatCount="indefinite" path="M148.0,104.0 H174.4" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.75;0.8;1" dur="7.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="4" fill="#e6c98f" filter="url(#gl)"><animateMotion dur="7.2s" begin="1.0s;8.2s" repeatCount="indefinite" path="M292.4,104.0 H318.8" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.75;0.8;1" dur="7.2s" begin="1.0s" repeatCount="indefinite"/></circle><circle r="4" fill="#e6c98f" filter="url(#gl)"><animateMotion dur="7.2s" begin="2.0s;9.2s" repeatCount="indefinite" path="M436.8,104.0 H463.20000000000005" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.75;0.8;1" dur="7.2s" begin="2.0s" repeatCount="indefinite"/></circle><circle r="4" fill="#e6c98f" filter="url(#gl)"><animateMotion dur="7.2s" begin="3.0s;10.2s" repeatCount="indefinite" path="M581.2,104.0 H607.6" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.75;0.8;1" dur="7.2s" begin="3.0s" repeatCount="indefinite"/></circle><circle r="4" fill="#e6c98f" filter="url(#gl)"><animateMotion dur="7.2s" begin="4.0s;11.2s" repeatCount="indefinite" path="M725.6,104.0 H752.0" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.75;0.8;1" dur="7.2s" begin="4.0s" repeatCount="indefinite"/></circle>
+<text x="30" y="172" class="tt">SPECIFY  ·  CONFIGURE  ·  EXTEND  ·  AUDIT</text>
+</svg>
