@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://shakil-sarder-odoo.pages.dev/"><img src="header.svg" alt="Md. Shakil Sarder, Odoo ERP Consultant" width="100%"></a>
+<a href="https://shakil-odoo-expert.pages.dev/"><img src="header.svg" alt="Md. Shakil Sarder, Odoo ERP Consultant" width="100%"></a>
 
 <br>
 
-<a href="https://shakil-sarder-odoo.pages.dev/"><img src="https://img.shields.io/badge/Live%20Portfolio-Open-c9a24f?style=for-the-badge&logo=googlechrome&logoColor=0d0b08&labelColor=0d0b08" alt="Live portfolio"></a>
+<a href="https://shakil-odoo-expert.pages.dev/"><img src="https://img.shields.io/badge/Live%20Portfolio-Open-c9a24f?style=for-the-badge&logo=googlechrome&logoColor=0d0b08&labelColor=0d0b08" alt="Live portfolio"></a>
 <a href="https://www.linkedin.com/in/shakilsrd-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-c9a24f?style=for-the-badge&logo=linkedin&logoColor=c9a24f&labelColor=0d0b08" alt="LinkedIn"></a>
 <a href="mailto:ariyanshakil0007@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-c9a24f?style=for-the-badge&logo=gmail&logoColor=c9a24f&labelColor=0d0b08" alt="Email"></a>
 <a href="#-how-a-project-flows"><img src="https://img.shields.io/badge/Jump%20to-Workflow-c9a24f?style=for-the-badge&labelColor=0d0b08" alt="Jump to workflow"></a>
@@ -29,12 +29,12 @@ I am an **Odoo ERP Consultant** based in Dhaka. I align system capabilities with
 <div align="center">
 <table>
 <tr>
-<td><a href="https://shakil-sarder-odoo.pages.dev/"><img src="card1.svg" alt="Consulting and implementation" width="440"></a></td>
-<td><a href="https://shakil-sarder-odoo.pages.dev/"><img src="card2.svg" alt="Custom module development" width="440"></a></td>
+<td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card1.svg" alt="Consulting and implementation" width="440"></a></td>
+<td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card2.svg" alt="Custom module development" width="440"></a></td>
 </tr>
 <tr>
-<td><a href="https://shakil-sarder-odoo.pages.dev/"><img src="card3.svg" alt="Automation and reporting" width="440"></a></td>
-<td><a href="https://shakil-sarder-odoo.pages.dev/"><img src="card4.svg" alt="Accounting, HR and audits" width="440"></a></td>
+<td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card3.svg" alt="Automation and reporting" width="440"></a></td>
+<td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card4.svg" alt="Accounting, HR and audits" width="440"></a></td>
 </tr>
 </table>
 </div>
@@ -117,7 +117,7 @@ I am an **Odoo ERP Consultant** based in Dhaka. I align system capabilities with
 - Based in **Dhaka, Bangladesh**
 - Focus: Odoo implementation, custom development, automation and reporting
 - Open to Odoo consulting, development and automation projects
-- Full interactive portfolio: [shakil-sarder-odoo.pages.dev](https://shakil-sarder-odoo.pages.dev/)
+- Full interactive portfolio: [shakil-odoo-expert.pages.dev](https://shakil-odoo-expert.pages.dev/)
 
 </details>
 
