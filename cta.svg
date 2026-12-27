@@ -5,6 +5,6 @@
 <g clip-path="url(#c)"><rect width="900" height="130" fill="url(#b)"/>
 <rect x="-160" width="120" height="130" fill="url(#s)" transform="skewX(-20)"><animate attributeName="x" values="-200;1000" dur="3.6s" repeatCount="indefinite"/></rect></g>
 <text x="40" y="58" class="h">Let's build something together.</text>
-<text x="40" y="90" class="p">ariyanshakil0007@gmail.com   ·   Odoo consulting, custom modules, automation</text>
+<text x="40" y="90" class="p">ariyanshakil0007@gmail.com   ·   Odoo implementation and automation</text>
 <g transform="translate(700 38)"><rect width="160" height="54" rx="27" fill="#0d0b08"><animate attributeName="opacity" values="1;.88;1" dur="2s" repeatCount="indefinite"/></rect><text x="80" y="33" text-anchor="middle" class="k">SAY HELLO →</text></g>
 </svg>
