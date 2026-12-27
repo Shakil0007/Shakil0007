@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://shakil-odoo-expert.pages.dev/"><img src="header.svg" alt="Md. Shakil Sarder, Odoo ERP Consultant" width="100%"></a>
+<a href="https://shakil-odoo-expert.pages.dev/"><img src="header.svg" alt="Md. Shakil Sarder, Business System Analyst" width="100%"></a>
 
 <br>
 
@@ -22,7 +22,7 @@
 
 ## 👋 About
 
-I am an **Odoo ERP Consultant** based in Dhaka. I align system capabilities with business goals, then build what the standard product does not cover: **custom modules, automations, reports and integrations**. I translate complex requirements into scalable, user-centric systems that keep data trustworthy and operations efficient.
+I am a **Business System Analyst** and Odoo ERP professional based in Dhaka, with hands-on experience in multi-company ERP implementation for hospitality, F&B and membership businesses. I work with **Odoo 19 and 20 configuration and deployment, Odoo Studio automation, UAT and user training**, and I am currently building Python skills for custom Odoo module development.
 
 ## 🧭 What I do
 
@@ -30,11 +30,11 @@ I am an **Odoo ERP Consultant** based in Dhaka. I align system capabilities with
 <table>
 <tr>
 <td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card1.svg" alt="Consulting and implementation" width="440"></a></td>
-<td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card2.svg" alt="Custom module development" width="440"></a></td>
+<td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card2.svg" alt="Configuration and deployment" width="440"></a></td>
 </tr>
 <tr>
 <td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card3.svg" alt="Automation and reporting" width="440"></a></td>
-<td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card4.svg" alt="Accounting, HR and audits" width="440"></a></td>
+<td><a href="https://shakil-odoo-expert.pages.dev/"><img src="card4.svg" alt="Accounting, HR and attendance" width="440"></a></td>
 </tr>
 </table>
 </div>
@@ -52,60 +52,62 @@ I am an **Odoo ERP Consultant** based in Dhaka. I align system capabilities with
 ## 🧰 Toolbox
 
 <div align="center">
-<img src="skills.svg" alt="Odoo ERP, Custom Modules, Odoo Studio, QWeb, Python, PostgreSQL, XML, JavaScript, Sales, Inventory, Point of Sale, Accounting, HR, Payroll" width="100%">
+<img src="skills.svg" alt="Odoo ERP, Server Actions, Odoo Studio, QWeb, Python, PostgreSQL, XML, JavaScript, Sales, Inventory, Point of Sale, Accounting, HR, Payroll, Loyalty, Linux, Git" width="100%">
 <br>
-<img src="https://skillicons.dev/icons?i=python,postgres,js,react,ts,html,css,git,linux,ubuntu&theme=dark" alt="Python, PostgreSQL, JavaScript, React, TypeScript, HTML, CSS, Git, Linux, Ubuntu">
+<img src="https://skillicons.dev/icons?i=docker,postgres,linux,ubuntu,git,github,python,js,react,html,css&theme=dark" alt="Docker, PostgreSQL, Linux, Ubuntu, Git, GitHub, Python, JavaScript, React, HTML, CSS">
 </div>
 
 ## 📂 Explore (click to expand)
 
 <details>
-<summary><b>Experience</b> &nbsp;·&nbsp; Executive, Odoo Implementation &nbsp;·&nbsp; Oct 2025 – Present</summary>
+<summary><b>Experience</b> &nbsp;·&nbsp; Business System Analyst &nbsp;·&nbsp; Apr 2025 – Present</summary>
 <br>
 
-**Cityscape International Ltd.**, Gulshan Avenue, Dhaka
+**Cityscape Lifestyle Limited**, Gulshan Avenue, Dhaka
 
-- Manage end-to-end Odoo implementations, aligning system configurations with organizational workflows.
-- Translate complex business requirements into clear functional specifications for the technical team.
-- Integrate Odoo with the WhatsApp Meta API to automate bulk messaging campaigns and streamline client communications.
-- Conduct system audits to ensure data integrity and optimize ERP reporting structures.
-- Administer the Pi HR system to manage enterprise payroll operations and employee data.
-- Provide functional support and targeted user training to maximize adoption.
-- Develop custom Odoo modules and Python scripts for ongoing enhancements.
-- Build Odoo Studio automations and server actions, KPI and QWeb Gantt reports, and payment QR automation.
-- Configure Odoo Accounting across multiple companies: invoicing, payments, journal entries and reporting.
+- Map business processes, gather requirements and configure Odoo 19 across multiple companies in hospitality, F&B and membership.
+- Set up restaurant and café POS: products, categories, pricing, taxes and payment methods.
+- Configure warehouses and products; handle receipts, transfers, stock adjustments and stock reports.
+- Manage vendors, RFQs, purchase orders, receipts and vendor bills; set up quotations, sales orders, pricelists and invoicing.
+- Set up CRM pipelines and stages; manage leads, contacts and bulk data import.
+- Configure multi-company journals, taxes, invoices, payments, journal entries and reports.
+- Configure loyalty programs, membership tiers and tier-based benefits.
+- Set up check-in/check-out, kiosk attendance and attendance reports; manage employee records, departments and payroll data.
+- Customize fields, views and reports with Odoo Studio; build automated workflows and server actions.
+- Manage users and access rights; deploy Odoo with Docker, PostgreSQL and Linux.
+- Run UAT and user training, troubleshoot technical issues and coordinate with vendors.
 
 </details>
 
 <details>
-<summary><b>Highlights</b> &nbsp;·&nbsp; things I have built and run</summary>
+<summary><b>Highlights</b> &nbsp;·&nbsp; what I set up and run in Odoo</summary>
 <br>
 
-| Area | What I did |
+| Area | What I do |
 |---|---|
-| **Custom Odoo modules** | Developed modules end to end (models, views, security and logic) plus Python scripts that extend the system when standard features are not enough. |
-| **Studio automations** | Automated workflows and server actions with Odoo Studio and Python, without touching core backend code. |
-| **Multi-company accounting** | Invoicing, payments, journal entries and reporting across several companies. |
-| **KPI reports (QWeb)** | A departmental KPI evaluation framework with custom QWeb templates producing dynamic Executive Gantt timeline reports. |
-| **Payment QR automation** | Rules that map payment journal entries and generate secure, dynamic QR codes. |
-| **Requirements and training** | Business needs turned into functional specifications, followed by user training. |
-| **Payroll and HR** | Pi HR administration for enterprise payroll operations and employee data. |
-| **ERP audits** | Regular audits that keep data clean and reporting useful for decision-makers. |
-| **WhatsApp integration** | Odoo connected to the WhatsApp Meta API for bulk messaging campaigns. |
+| **Restaurant and café POS** | Products, categories, pricing, taxes and payment methods. |
+| **Multi-company accounting** | Journals, taxes, invoices, payments, journal entries and reports. |
+| **Inventory and purchase** | Warehouses, RFQs, purchase orders, receipts, transfers, stock adjustments and vendor bills. |
+| **Membership and loyalty** | Loyalty programs, membership tiers and tier-based benefits. |
+| **CRM and sales** | Pipelines, quotations, sales orders, pricelists, leads, contacts and bulk data import. |
+| **Studio and automation** | Custom fields, views and reports, automated workflows and server actions. |
+| **Attendance and HR** | Check-in/check-out, kiosk attendance, employee records, departments and payroll data. |
+| **Odoo deployment** | Odoo with Docker, PostgreSQL and Linux, plus users and access rights. |
+| **Requirements, UAT and training** | Requirement analysis, business process mapping, UAT and user training. |
 
 </details>
 
 <details>
-<summary><b>A taste of the code</b> &nbsp;·&nbsp; a minimal custom module manifest</summary>
+<summary><b>A taste of the setup</b> &nbsp;·&nbsp; a minimal Odoo deployment outline</summary>
 
-```python
-# __manifest__.py
-{
-    "name": "Custom Business Module",
-    "depends": ["account", "point_of_sale"],
-    "data": ["views/custom_views.xml"],
-    "installable": True,
-}
+```yaml
+# docker-compose.yml
+services:
+  odoo:
+    image: odoo:19
+    depends_on: [db]
+  db:
+    image: postgres:16
 ```
 
 </details>
@@ -115,8 +117,8 @@ I am an **Odoo ERP Consultant** based in Dhaka. I align system capabilities with
 <br>
 
 - Based in **Dhaka, Bangladesh**
-- Focus: Odoo implementation, custom development, automation and reporting
-- Open to Odoo consulting, development and automation projects
+- Focus: Odoo implementation, deployment, automation and user training
+- Open to Odoo implementation, deployment and automation projects
 - Full interactive portfolio: [shakil-odoo-expert.pages.dev](https://shakil-odoo-expert.pages.dev/)
 
 </details>
